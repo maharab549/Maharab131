@@ -97,9 +97,10 @@
       color: #ca8a04;
     }
   </style>
+<link rel="stylesheet" href="site.css">
 <base target="_blank">
 </head>
-<body class="bg-base text-gray-900 antialiased font-sans">
+<body class="academic-page bg-base text-gray-900 antialiased font-sans">
 
   <!-- Mobile Header -->
   <header class="lg:hidden fixed inset-x-0 top-0 bg-white border-b z-20">
@@ -120,11 +121,11 @@
   </header>
 
   <!-- Wrapper -->
-  <div class="max-w-7xl mx-auto flex flex-col lg:flex-row lg:space-x-8 min-h-screen pt-16 lg:pt-0">
+  <div class="site-layout max-w-7xl mx-auto flex flex-col lg:flex-row lg:space-x-8 min-h-screen pt-16 lg:pt-0">
 
     <!-- Sidebar -->
-    <aside class="hidden lg:block lg:max-w-xs bg-white border-r sticky top-0 lg:static shadow-md z-10" aria-label="Sidebar">
-      <div class="py-10 px-6 text-center">
+    <aside class="profile-sidebar hidden lg:block lg:max-w-xs bg-white border-r sticky top-0 lg:static shadow-md z-10" aria-label="Sidebar">
+      <div class="profile-heading py-10 px-6 text-center">
         <img src="images/profile.jpg" alt="Photo of Maharab Hossen" class="w-40 h-40 rounded-full object-cover ring-4 ring-primary/30 mx-auto" loading="lazy" width="160" height="160" />
         <h1 class="mt-4 text-3xl font-bold text-primary">Maharab Hossen</h1>
         <p class="text-primary font-medium">Computer Science Undergraduate</p>
@@ -136,14 +137,14 @@
           <li><strong>Location:</strong> Nanjing, Pukou, Jiangsu, China</li>
           <li><strong>Email:</strong> <a href="mailto:maharab131@gmail.com" class="text-accent hover:underline">maharab131@gmail.com</a></li>
           <li><strong>GitHub:</strong> <a href="https://github.com/maharab549" class="text-accent hover:underline">@maharab549</a></li>
-          <li><strong>Hugging Face:</strong> <a href="https://huggingface.co/maharab131" class="text-accent hover:underline">🤗 maharab131</a></li>
+          <li><strong>Hugging Face:</strong> <a href="https://huggingface.co/maharab131" class="text-accent hover:underline">maharab131</a></li>
           <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/maharab-hossen" class="text-accent hover:underline">in/maharabhossen</a></li>
           <li><strong>WeChat:</strong> <span class="font-medium">maharab13</span></li>
         </ul>
-        <a href="certificates.html" target="_blank" class="mt-4 block w-full text-center px-4 py-2.5 bg-primary text-white rounded-md font-medium hover:bg-blue-800 transition-colors">
-          📜 My Certificates
+        <a href="certificates.html" target="_blank" class="profile-resource">
+          Certificates
         </a>
-        <a href="cv.html" class="mt-3 block text-center text-accent hover:underline">View Web CV</a>
+        <a href="cv.html" class="profile-resource">View Web CV</a>
       </section>
       <nav class="mt-10 px-6 pb-10">
         <ul class="space-y-2 text-sm font-medium">
@@ -164,18 +165,17 @@
     </aside>
 
     <!-- Main Content -->
-    <main class="flex-1 p-6 lg:p-8 space-y-14">
+    <main class="academic-content flex-1 p-6 lg:p-8 space-y-14">
 
       <section id="about" class="fade space-y-4" tabindex="0">
 <h2 class="text-2xl font-semibold text-primary border-b pb-1">About Me</h2>
 <p>I’m <strong>Maharab Hossen</strong>, a B.Sc. student in Computer Science &amp; Technology at <strong>Nanjing Tech University</strong>, expecting to graduate in <strong>June 2027</strong> with a current CGPA of <strong>3.55/4.00</strong>.</p>
 <p>My research experience spans efficient LLM inference, reinforcement learning for traffic control, distributed AI computing, and embedded autonomous driving. Two manuscripts have been accepted: one in <em>Transportation Safety and Environment</em> and one at <em>ICEFront 2026</em>.</p>
-<div class="flex flex-wrap gap-3"><a href="Maharab_CV.pdf" target="_blank" rel="noopener" class="inline-block rounded-md bg-primary px-4 py-2 text-white font-medium hover:bg-blue-800">Download CV (PDF)</a><a href="https://github.com/maharab549" target="_blank" rel="noopener" class="inline-block rounded-md border border-primary px-4 py-2 text-primary font-medium hover:bg-blue-50">Research Code</a></div>
 </section>
 
       <section id="research" class="fade space-y-4" tabindex="0">
 <h2 class="text-2xl font-semibold text-primary border-b pb-1">Research Interests</h2>
-<p>My research focuses on <strong>natural language processing and representation learning</strong>, particularly how Transformer-based models can improve language understanding and generalise with limited or heterogeneous training data.</p><ul class="list-disc pl-5 space-y-2"><li><strong>Large language models and semantic representations:</strong> improving representation quality for language understanding and text classification.</li><li><strong>Data-efficient learning:</strong> semi-supervised learning and model adaptation when labelled data are limited.</li></ul>
+<p>My research focuses on natural language processing and intelligent representation learning, with particular interests in large language models, semantic representation, and data‑efficient model adaptation. I aim to explore how deep‑learning and Transformer‑based techniques can improve language understanding, representation quality, and generalisation under limited or heterogeneous training data. My research interests include natural language processing, large language models, representation learning, semi‑supervised learning, text classification, Transformer models, model adaptation, and intelligent information processing.</p>
 </section>
 
       <section id="publications" class="fade space-y-4" tabindex="0">
@@ -383,10 +383,10 @@
         <div class="mt-6 text-sm text-gray-600 space-y-2">
           <p><strong>Email:</strong> <a href="mailto:maharab131@gmail.com" class="text-accent hover:underline">maharab131@gmail.com</a></p>
           <p><strong>GitHub:</strong> <a href="https://github.com/maharab549" class="text-accent hover:underline">@maharab549</a></p>
-          <p><strong>Hugging Face:</strong> <a href="https://huggingface.co/maharab131" class="text-accent hover:underline">🤗 maharab131</a></p>
+          <p><strong>Hugging Face:</strong> <a href="https://huggingface.co/maharab131" class="text-accent hover:underline">maharab131</a></p>
           <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/maharab-hossen" class="text-accent hover:underline">in/maharabhossen</a></p>
           <a href="certificates.html" target="_blank" class="mt-3 block w-full text-center px-4 py-2.5 bg-primary text-white rounded-md font-medium hover:bg-blue-800 transition-colors">
-            📜 My Certificates
+            Certificates
           </a>
         </div>
       </nav>
