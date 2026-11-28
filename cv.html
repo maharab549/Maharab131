@@ -17,11 +17,11 @@ body {
 
 .page {
   width: 210mm;
-  height: 297mm;
+  min-height: 297mm;
   margin: 0 auto;
   background: #ffffff;
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   box-shadow: 0 0 30px rgba(0,0,0,0.2);
 }
 
@@ -450,7 +450,7 @@ body {
     box-shadow: none;
     margin: 0;
     width: 210mm;
-    height: 297mm;
+    min-height: 297mm;
   }
 }
 
@@ -458,235 +458,107 @@ body {
   size: A4;
   margin: 0;
 }
+
+.page { height: auto; }
+.main-body { align-items: flex-start; padding-bottom: 24px; }
+.l-section p, .r-section p, .l-section li, .r-section li { font-size: 10px; line-height: 1.55; color: #444; margin-bottom: 5px; }
+.l-section ul, .r-section ul { padding-left: 14px; margin: 6px 0 12px; }
+.l-section strong, .r-section strong { color: #111; }
+a { color: inherit; }
+@media screen and (max-width: 800px) {
+  .page { width: 100%; }
+  .header, .about-section { padding-left: 20px; padding-right: 20px; }
+  .main-body { display: block; }
+  .left-col, .right-col { width: 100%; padding: 0 20px; }
+  .name-area h1 { font-size: 28px; }
+  .photo-wrap { width: 90px; height: 112px; }
+}
+@media print {
+  @page { margin: 12mm; }
+  .page { width: auto; min-height: 0; height: auto; }
+  .main-body { display: block; }
+  .left-col, .right-col { width: 100%; padding: 0 40px; }
+  h2 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+}
 </style>
 <base target="_blank">
-<base target="_blank">
 </head>
-<body>
-<div class="page">
-
-  <!-- HEADER -->
-  <div class="header">
-    <!-- Top row: name on left, photo on right -->
-    <div class="header-top">
-      <div class="name-area">
-        <h1>MAHARAB HOSSEN</h1>
-        <div class="subtitle">AI Researcher & Vision<br>Developer</div>
-      </div>
-      <div class="photo-wrap">
-        <img src="https://raw.githubusercontent.com/maharab549/Maharab131/main/images/profile.jpg" alt="Profile Photo" onerror="this.style.display='none'">
-      </div>
-    </div>
-
-    <!-- Contact bar - FULL WIDTH below both name and photo -->
-    <div class="contact-bar">
-      <!-- Row 1: Phone, Location, Email -->
-      <div class="contact-row">
-        <div class="contact-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          +86 19850058702
-        </div>
-        <div class="contact-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Pukou, Jiangsu, China
-        </div>
-        <div class="contact-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          maharab13l@gmail.com
-        </div>
-      </div>
-      <!-- Row 2: WeChat, GitHub, Hugging Face -->
-      <div class="contact-row">
-        <div class="contact-item">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          WeChat: maharab131
-        </div>
-        <div class="contact-item">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-          GitHub: maharab549
-        </div>
-        <div class="contact-item">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 2.5c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm0 14.5c-3.6 0-6.5-2.9-6.5-6.5s2.9-6.5 6.5-6.5 6.5 2.9 6.5 6.5-2.9 6.5-6.5 6.5z"/><path d="M10.5 7c-1.9 0-3.5 1.6-3.5 3.5S8.6 14 10.5 14s3.5-1.6 3.5-3.5S12.4 7 10.5 7z"/><path d="M17.5 2.5c-2.5 0-4.5 2-4.5 4.5s2 4.5 4.5 4.5 4.5-2 4.5-4.5-2-4.5-4.5-4.5zm0 7c-1.4 0-2.5-1.1-2.5-2.5s1.1-2.5 2.5-2.5 2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"/></svg>
-          Hugging Face: maharab131
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ABOUT ME -->
-  <div class="about-section">
-    <div class="section-title">ABOUT ME</div>
-    <p class="about-text">
-      Innovative Computer Vision Engineer with a B.Eng in Computer Science and Technology, educated in China. Skilled in autonomous systems, computer vision, robotics, and cybersecurity, with hands-on expertise in Jetson Nano, ROS, YOLOv5, OpenCV, and embedded AI. Experienced in developing autonomous vehicle pipelines, intelligent perception modules, and secure AI systems. Passionate about real-time vision, robotics, and privacy-preserving AI, combining multicultural perspective with technical excellence to deliver impactful research and deployable solutions.
-    </p>
-  </div>
-
-  <!-- MAIN BODY -->
-  <div class="main-body">
-    <div class="timeline-line"></div>
-
-    <!-- Timeline dots -->
-    <div class="tdot" style="top: 12px;"></div>
-    <div class="tdot" style="top: 66px;"></div>
-    <div class="tdot" style="top: 108px;"></div>
-    <div class="tdot" style="top: 208px;"></div>
-    <div class="tdot" style="top: 290px;"></div>
-    <div class="tdot" style="top: 376px;"></div>
-
-    <!-- LEFT COLUMN -->
-    <div class="left-col">
-
-      <!-- EDUCATION -->
-      <div class="l-section">
-        <div class="l-section-title">Education</div>
-        <div class="edu-entry">
-          <div class="edu-school">NANJING TECH UNIVERSITY</div>
-          <div class="edu-detail">Computer Science & Technology<br>-3rd Year (CGPA 3.44/4.00)</div>
-        </div>
-        <div class="edu-entry">
-          <div class="edu-school">MISIR ALI KHAN MEMORIAL COLLEGE</div>
-          <div class="edu-detail">Science<br>GPA 5.0/5.0 (2022)</div>
-        </div>
-      </div>
-
-      <!-- SKILL -->
-      <div class="l-section">
-        <div class="l-section-title">Skill</div>
-        <div class="skill-cat">
-          <div class="skill-name">Programming</div>
-          <div class="skill-items">Python, C++, JavaScript, Bash</div>
-        </div>
-        <div class="skill-cat">
-          <div class="skill-name">Frameworks</div>
-          <div class="skill-items">PyTorch, TensorFlow, ROS, Flask</div>
-        </div>
-        <div class="skill-cat">
-          <div class="skill-name">Vision/Edge</div>
-          <div class="skill-items">OpenCV, YOLOv, TensorRT</div>
-        </div>
-        <div class="skill-cat">
-          <div class="skill-name">Tools</div>
-          <div class="skill-items">Git, Docker, Anaconda, CUDA, Figma, Adobe Photoshop, Adobe Illustrator, Microsoft Office</div>
-        </div>
-      </div>
-
-      <!-- LANGUAGE -->
-      <div class="l-section">
-        <div class="l-section-title">Language</div>
-        <ul class="lang-list">
-          <li><strong>Bengali:</strong> Native</li>
-          <li><strong>English:</strong> Professional Proficiency</li>
-          <li><strong>Chinese (Mandarin):</strong> Conversational</li>
-        </ul>
-      </div>
-
-      <!-- REFERENCE -->
-      <div class="l-section">
-        <div class="l-section-title">Reference</div>
-        <div class="ref-entry">
-          <div class="ref-name">王兴亚</div>
-          <div class="ref-org">Nanjing Tech University</div>
-          <div class="ref-contact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            19850062203
-          </div>
-          <div class="ref-contact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            xingyawang@outlook.com
-          </div>
-        </div>
-        <div class="ref-entry">
-          <div class="ref-name">MOSTASIN AHMED</div>
-          <div class="ref-org">Golden Way IT Institute</div>
-          <div class="ref-contact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            +8801724246538
-          </div>
-          <div class="ref-contact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            betlabstudio@gmail.com
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- RIGHT COLUMN -->
-    <div class="right-col">
-
-      <!-- WORK EXPERIENCE -->
-      <div class="r-section">
-        <div class="r-section-title">Work Experience</div>
-        <div class="work-entry">
-          <div class="work-header">
-            <span class="work-title">Senior Graphics Designer — Bluefrontier</span>
-            <span class="work-date">2023 – NOW</span>
-          </div>
-          <p class="work-desc">Led design projects for global clients, delivering branding, campaigns, and social media content. Collaborated with teams, mentored juniors, and specialized in Adobe Creative Suite, Figma, and motion graphics.</p>
-        </div>
-        <div class="work-entry">
-          <div class="work-header">
-            <span class="work-title">IT Trainer — Golden Way IT Institute</span>
-            <span class="work-date">2019 – 2023</span>
-          </div>
-          <p class="work-desc">Trained students and professionals in computer fundamentals, programming, and design tools; developed course materials, guided projects, and mentored learners to build technical skills and career readiness.</p>
-        </div>
-      </div>
-
-      <!-- CERTIFICATION -->
-      <div class="r-section">
-        <div class="r-section-title">Certification</div>
-        <div class="cert-grid">
-          <div class="cert-col">
-            <ul>
-              <li>Machine Learning Basics — Udemy</li>
-              <li>Deep Learning Specialization — Coursera</li>
-              <li>Jetson Nano Developer Workshop — NVIDIA</li>
-              <li>AI For Everyone — Andrew Ng</li>
-              <li>ROS Programming for Beginners — Udemy</li>
-            </ul>
-          </div>
-          <div class="cert-col">
-            <ul>
-              <li>Cyber Security: From Beginner to Expert — Udemy</li>
-              <li>Build a Blockchain from Zero — Hardware Academy</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- AWARD -->
-      <div class="r-section">
-        <div class="r-section-title">Award</div>
-        <ul class="award-list">
-          <li>27th China Robot and Artificial Intelligence Competition National Finals — Third Prize</li>
-          <li>27th China Robot and Artificial Intelligence Competition Provincial Final — Second Prize</li>
-          <li>Outstanding International Student — Nanjing Tech University</li>
-          <li>Nanjing Government Scholarship — Nanjing Tech University</li>
-          <li>Smart Vehicle Challenge Finalist — Nanjing Tech University</li>
-          <li>Best Undergraduate Project — Vision-based Car</li>
-          <li>BD Clean — Special Member Award</li>
-          <li>Utshorgo Blood Foundation — Lifetime Donor Award</li>
-        </ul>
-      </div>
-
-      <!-- PROJECTS -->
-      <div class="r-section">
-        <div class="r-section-title">Projects</div>
-        <ul class="project-list">
-          <li><strong>Autonomous Car with YOLOv5 & ROS</strong> — Lane tracking and sign recognition on Jetson Nano.</li>
-          <li><strong>Crypto Predictor AI</strong> — Predicts cryptocurrency prices using historical market data and news sentiment analysis.</li>
-          <li><strong>Blockchain Data Sharing Platform</strong> — Secure data sharing with Ethereum-based blockchain network.</li>
-          <li><strong>Posture-Estimation Pipeline</strong> — Real-time keypoint detection for ergonomic analysis.</li>
-          <li><strong>ROS Node Development</strong> — Real-time road segmentation and control fusion with OpenCV.</li>
-          <li><strong>Online Restaurant Management System</strong> — Theme-based system for business owners to manage their restaurant.</li>
-        </ul>
-      </div>
-
-    </div>
-
-  </div>
-
-</div>
-</body>
-</html>
+<body><main class="page">
+<header class="header"><div class="header-top"><div class="name-area"><h1>MAHARAB HOSSEN</h1><p class="subtitle">NLP &amp; AI Researcher</p></div><div class="photo-wrap"><img src="images/profile.jpg" alt="Maharab Hossen"></div></div>
+<div class="contact-bar"><div class="contact-row"><a class="contact-item" href="tel:+8619850058702">+86 19850058702</a><a class="contact-item" href="mailto:maharab131@gmail.com">maharab131@gmail.com</a><span class="contact-item">WeChat: maharab13</span></div><div class="contact-row"><a class="contact-item" href="https://github.com/maharab549">github.com/maharab549</a><span class="contact-item">Nanjing, Pukou, Jiangsu, China</span></div></div></header>
+<section class="about-section"><h2 class="section-title">Research Interests</h2><p class="about-text">My research focuses on natural language processing and intelligent representation learning, with particular interests in large language models, semantic representation, and data‑efficient model adaptation. I aim to explore how deep‑learning and Transformer‑based techniques can improve language understanding, representation quality, and generalisation under limited or heterogeneous training data. My research interests include natural language processing, large language models, representation learning, semi‑supervised learning, text classification, Transformer models, model adaptation, and intelligent information processing.</p></section><div class="main-body"><div class="left-col"><section class="r-section"><h2 class="r-section-title">Education</h2><p><strong>Nanjing Tech University</strong></p>
+<p>Bachelor of Science in Computer Science &amp; Technology | CGPA: 3.55/4.00 | Expected June 2027</p>
+<p>Nanjing, China</p>
+<p>6th Semester</p>
+<p><strong>Misir Ali Khan Memorial College</strong></p>
+<p>Science | GPA: 5.0/5.0</p>
+<p>Bangladesh</p></section>
+<section class="r-section"><h2 class="r-section-title">Skills</h2><p><strong>Programming</strong>: Python, C++, JavaScript, Bash, SQL, Git</p>
+<p><strong>Deep Learning &amp; AI Frameworks</strong>: PyTorch, TensorFlow, Hugging Face Transformers, ONNX Runtime, TensorRT</p>
+<p><strong>LLM Systems</strong>: Fine‑Tuning (LoRA, QLoRA), RAG Pipelines, KV Cache Optimisation, Model Quantisation (GPTQ, AWQ), vLLM, Tensor Parallelism, ONNX Optimisation</p>
+<p><strong>Machine Learning</strong>: Reinforcement Learning, Transfer Learning</p>
+<p><strong>Systems &amp; Deployment</strong>: Linux, Docker, Kubernetes, CUDA, NVIDIA Jetson, FastAPI, Redis, PostgreSQL, High‑Performance Computing, Distributed Training</p></section>
+<section class="r-section"><h2 class="r-section-title">Languages</h2><p>Bengali: Native | English: Professional Proficiency | Chinese (Mandarin): Conversational (HSK‑4)</p></section>
+<section class="r-section"><h2 class="r-section-title">Certificates</h2><ul class="list-disc pl-5 space-y-2">
+<li>Deep Learning Specialization — Coursera</li>
+<li>Advanced Intelligent Computing &amp; Deep Learning — Coursera</li>
+<li>Distributed Systems &amp; Cloud Architecture — Linux Academy</li>
+<li>Jetson Nano Developer Workshop — NVIDIA</li>
+<li>Advanced Computer Vision with OpenCV — Professional</li>
+</ul></section></div><div class="right-col"><section class="r-section"><h2 class="r-section-title">Research Experience</h2><p><strong>Cooperative Research Lab — Researcher / System Engineer</strong> 2025 – Present</p>
+<p><em>M‑RESLIGHT — Deep Residual Reinforcement Learning Framework for Urban Traffic Control | Manuscript accepted with Oxford University Press</em></p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Designed an AI system architecture for large‑scale traffic signal control using Deep Reinforcement Learning.</li>
+<li>Developed scalable traffic‑state representations and an integrated training–simulation pipeline.</li>
+<li>Investigated system scalability, efficient inference, and intelligent decision‑making across large traffic networks.</li>
+</ul>
+<p><strong>Nanjing Tech University — Artificial Intelligence Research Group, Research Assistant</strong> Oct 2024 – Apr 2025</p>
+<p><em>LLM Systems &amp; Efficient LLM Inference</em></p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Researched LLM systems and efficient inference, focusing on system efficiency and scalable model execution.</li>
+<li>Worked with GPU computing, CUDA, PyTorch, vLLM, ONNX Runtime, and TensorRT for AI model deployment.</li>
+<li>Investigated LLM optimisation, model quantisation, and runtime efficiency for intelligent computing workloads.</li>
+</ul>
+<p><strong>AI Systems &amp; Distributed Computing Lab — Systems Research Project</strong> 2024 – 2025</p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Explored distributed computing and system architectures for scalable AI workloads.</li>
+<li>Investigated resource allocation, parallel computing, GPU computing, and heterogeneous systems.</li>
+<li>Developed system‑level components for LLM inference and AI acceleration, focusing on runtime and memory optimisation.</li>
+</ul>
+<p><strong>IRCM Lab — Autonomous Driving Researcher</strong> 2024 – 2025</p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Worked on AI system architecture and intelligent computing for autonomous driving applications.</li>
+<li>Integrated AI perception and decision‑making components into an embedded computing pipeline.</li>
+<li>Explored edge AI and AI model deployment under real‑time system constraints.</li>
+</ul></section>
+<section class="r-section"><h2 class="r-section-title">Publications</h2><ul class="list-disc pl-5 space-y-2">
+<li><em>M‑RESLIGHT: Deep Residual Reinforcement Learning Framework for Urban Traffic Control</em>. Accepted in <em>Transportation Safety and Environment</em> (Oxford University Press), 1 September 2026.</li>
+<li><em>CausalFabricNet: Unified Open‑Set Anomaly Detection and Causal Root‑Cause Diagnosis in Fabric Inspection</em>. Accepted at ICEFront 2026 (Paper ID: 635); forthcoming in ACM International Conference Proceedings Series (ACM ICPS).</li>
+</ul></section>
+<section class="r-section"><h2 class="r-section-title">Projects</h2><ul class="list-disc pl-5 space-y-2">
+<li><strong>AI Accelerator Compiler</strong> | Compiler optimisations for AI accelerators: operator fusion, memory optimisation, graph transformation, hardware‑specific execution.</li>
+<li><strong>Ultra LLM Engine</strong> | LLM inference engine with KV‑Cache optimisation, memory management, batching, GPU execution, and efficient inference.</li>
+<li><strong>HeteroSched</strong> | Workload scheduler for CPU–GPU heterogeneous systems optimising task scheduling, resource allocation, and accelerator utilisation.</li>
+<li><strong>DistStore AI</strong> | Distributed storage using partitioning, replication, caching, and workload‑aware data placement for data‑intensive AI workloads.</li>
+<li><strong>AIRuntime</strong> | AI runtime for operator execution, memory management, workload scheduling, and heterogeneous accelerator optimisation.</li>
+<li><strong>CloudEdge AI</strong> | AI workload placement and task offloading across cloud–edge resources for latency‑sensitive intelligent applications.</li>
+<li><strong>M‑RESLIGHT</strong> | Scalable reinforcement‑learning system using PPO and residual representation learning for large‑scale Intelligent Transportation Systems.</li>
+<li><strong>VehicleFormer</strong> | Graph‑Augmented Causal Transformer with World Model for Zero‑Shot Generalisation in Multi‑Network Intelligent Connected Vehicle Systems.</li>
+<li><strong>Weave</strong> | Hugging Face dataset merging toolkit.</li>
+</ul></section>
+<section class="r-section"><h2 class="r-section-title">Leadership Experience</h2><p><strong>Vice President, Publicity Department, Overseas College — Nanjing Tech University</strong> 2024 – Present</p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Oversaw and coordinated all college‑level events and occasions managed by the department.</li>
+<li>Managed full photography operations, including on‑site shooting for all department‑hosted activities.</li>
+<li>Handled media content production and video recording &amp; editing tasks.</li>
+<li>Planned and executed overall event logistics and arrangements for department‑run functions.</li>
+</ul></section>
+<section class="r-section"><h2 class="r-section-title">Honors & Awards</h2><ul class="list-disc pl-5 space-y-2">
+<li>27th China Robot and Artificial Intelligence Competition — National Finals, Third Prize</li>
+<li>27th China Robot and Artificial Intelligence Competition — Provincial Final, Second Prize</li>
+<li>Nanjing Government Scholarship (Top 1% Academic Excellence) — Nanjing Tech University</li>
+<li>Red Cross First Aider Certificate (ID NO: 320101242003731000482)</li>
+<li>Nanjing Tech University 9th Red Cross First Aid Contest — Group First Prize</li>
+<li>Nanjing Tech University 9th Red Cross First Aid Contest — Outstanding First Responder</li>
+</ul></section></div></div></main></body></html>

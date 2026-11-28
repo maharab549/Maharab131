@@ -1,0 +1,89 @@
+# MAHARAB HOSSEN
++86 19850058702 | maharab131@gmail.com | Wechat: maharab13 | github.com/maharab549 | Nanjing, Pukou, Jiangsu, China
+
+## RESEARCH INTERESTS
+My research focuses on natural language processing and intelligent representation learning, with particular interests in large language models, semantic representation, and data‑efficient model adaptation. I aim to explore how deep‑learning and Transformer‑based techniques can improve language understanding, representation quality, and generalisation under limited or heterogeneous training data. My research interests include natural language processing, large language models, representation learning, semi‑supervised learning, text classification, Transformer models, model adaptation, and intelligent information processing.
+
+## EDUCATION
+**Nanjing Tech University**
+Bachelor of Science in Computer Science & Technology | CGPA: 3.55/4.00 | Expected June 2027
+Nanjing, China
+6th Semester
+
+**Misir Ali Khan Memorial College**
+Science | GPA: 5.0/5.0
+Bangladesh
+
+## SKILLS
+**Programming**: Python, C++, JavaScript, Bash, SQL, Git
+
+**Deep Learning & AI Frameworks**: PyTorch, TensorFlow, Hugging Face Transformers, ONNX Runtime, TensorRT
+
+**LLM Systems**: Fine‑Tuning (LoRA, QLoRA), RAG Pipelines, KV Cache Optimisation, Model Quantisation (GPTQ, AWQ), vLLM, Tensor Parallelism, ONNX Optimisation
+
+**Machine Learning**: Reinforcement Learning, Transfer Learning
+
+**Systems & Deployment**: Linux, Docker, Kubernetes, CUDA, NVIDIA Jetson, FastAPI, Redis, PostgreSQL, High‑Performance Computing, Distributed Training
+
+## RESEARCH EXPERIENCE
+**Cooperative Research Lab — Researcher / System Engineer** 2025 – Present
+*M‑RESLIGHT — Deep Residual Reinforcement Learning Framework for Urban Traffic Control | Manuscript accepted with Oxford University Press*
+- Designed an AI system architecture for large‑scale traffic signal control using Deep Reinforcement Learning.
+- Developed scalable traffic‑state representations and an integrated training–simulation pipeline.
+- Investigated system scalability, efficient inference, and intelligent decision‑making across large traffic networks.
+
+**Nanjing Tech University — Artificial Intelligence Research Group, Research Assistant** Oct 2024 – Apr 2025
+*LLM Systems & Efficient LLM Inference*
+- Researched LLM systems and efficient inference, focusing on system efficiency and scalable model execution.
+- Worked with GPU computing, CUDA, PyTorch, vLLM, ONNX Runtime, and TensorRT for AI model deployment.
+- Investigated LLM optimisation, model quantisation, and runtime efficiency for intelligent computing workloads.
+
+**AI Systems & Distributed Computing Lab — Systems Research Project** 2024 – 2025
+- Explored distributed computing and system architectures for scalable AI workloads.
+- Investigated resource allocation, parallel computing, GPU computing, and heterogeneous systems.
+- Developed system‑level components for LLM inference and AI acceleration, focusing on runtime and memory optimisation.
+
+**IRCM Lab — Autonomous Driving Researcher** 2024 – 2025
+- Worked on AI system architecture and intelligent computing for autonomous driving applications.
+- Integrated AI perception and decision‑making components into an embedded computing pipeline.
+- Explored edge AI and AI model deployment under real‑time system constraints.
+
+## PUBLICATIONS
+1. *M‑RESLIGHT: Deep Residual Reinforcement Learning Framework for Urban Traffic Control*. Accepted in *Transportation Safety and Environment* (Oxford University Press), 1 September 2026.
+2. *CausalFabricNet: Unified Open‑Set Anomaly Detection and Causal Root‑Cause Diagnosis in Fabric Inspection*. Accepted at ICEFront 2026 (Paper ID: 635); forthcoming in ACM International Conference Proceedings Series (ACM ICPS).
+
+## PROJECTS
+- **AI Accelerator Compiler** | Compiler optimisations for AI accelerators: operator fusion, memory optimisation, graph transformation, hardware‑specific execution.
+- **Ultra LLM Engine** | LLM inference engine with KV‑Cache optimisation, memory management, batching, GPU execution, and efficient inference.
+- **HeteroSched** | Workload scheduler for CPU–GPU heterogeneous systems optimising task scheduling, resource allocation, and accelerator utilisation.
+- **DistStore AI** | Distributed storage using partitioning, replication, caching, and workload‑aware data placement for data‑intensive AI workloads.
+- **AIRuntime** | AI runtime for operator execution, memory management, workload scheduling, and heterogeneous accelerator optimisation.
+- **CloudEdge AI** | AI workload placement and task offloading across cloud–edge resources for latency‑sensitive intelligent applications.
+- **M‑RESLIGHT** | Scalable reinforcement‑learning system using PPO and residual representation learning for large‑scale Intelligent Transportation Systems.
+- **VehicleFormer** | Graph‑Augmented Causal Transformer with World Model for Zero‑Shot Generalisation in Multi‑Network Intelligent Connected Vehicle Systems.
+- **Weave** | Hugging Face dataset merging toolkit.
+
+## LEADERSHIP EXPERIENCE
+**Vice President, Publicity Department, Overseas College — Nanjing Tech University** 2024 – Present
+- Oversaw and coordinated all college‑level events and occasions managed by the department.
+- Managed full photography operations, including on‑site shooting for all department‑hosted activities.
+- Handled media content production and video recording & editing tasks.
+- Planned and executed overall event logistics and arrangements for department‑run functions.
+
+## HONORS & AWARDS
+- 27th China Robot and Artificial Intelligence Competition — National Finals, Third Prize
+- 27th China Robot and Artificial Intelligence Competition — Provincial Final, Second Prize
+- Nanjing Government Scholarship (Top 1% Academic Excellence) — Nanjing Tech University
+- Red Cross First Aider Certificate (ID NO: 320101242003731000482)
+- Nanjing Tech University 9th Red Cross First Aid Contest — Group First Prize
+- Nanjing Tech University 9th Red Cross First Aid Contest — Outstanding First Responder
+
+## CERTIFICATES
+- Deep Learning Specialization — Coursera
+- Advanced Intelligent Computing & Deep Learning — Coursera
+- Distributed Systems & Cloud Architecture — Linux Academy
+- Jetson Nano Developer Workshop — NVIDIA
+- Advanced Computer Vision with OpenCV — Professional
+
+## LANGUAGES
+Bengali: Native | English: Professional Proficiency | Chinese (Mandarin): Conversational (HSK‑4)
