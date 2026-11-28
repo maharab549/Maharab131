@@ -80,3 +80,41 @@ body.academic-page { background: #fff; color: var(--ink); font-family: -apple-sy
 .academic-page #publications li::before { content: counter(publication, decimal-leading-zero); position: absolute; left: 0; top: 6px; color: #6e929c; font-size: 11px; letter-spacing: .06em; }
 .academic-page #projects .repo-card + .repo-card { margin-top: 20px; }
 @media (max-width: 480px) { .academic-page .content-topline { margin-bottom: 28px; font-size: 10px; gap: 12px; } }
+
+/* Keep every desktop navigation link visible without a separate sidebar scroll. */
+.academic-page .profile-sidebar { padding: 24px; }
+.academic-page .profile-heading { padding-bottom: 14px; }
+.academic-page .profile-heading img { width: 88px; height: 88px; margin-bottom: 16px; }
+.academic-page .profile-heading h1 { font-size: 25px; }
+.academic-page .sidebar-contact { display: grid; gap: 4px; text-align: center; font-size: 12px; line-height: 1.6; }
+.academic-page .sidebar-contact span { color: #a7bacb; font-size: 11px; }
+.academic-page .sidebar-resources { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 18px; }
+.academic-page .profile-sidebar .sidebar-resources .profile-resource { margin: 0; min-height: 40px; padding: 9px 8px; gap: 6px; font-size: 11px; }
+.academic-page .profile-sidebar nav { margin-top: 20px; padding-top: 16px; }
+.academic-page .profile-sidebar nav .sidebar-label { margin-bottom: 10px; }
+.academic-page .profile-sidebar nav ul { gap: 5px; }
+.academic-page .profile-sidebar .nav-link { min-height: 40px; padding: 8px; font-size: 11px; }
+.academic-page .academic-content strong { color: #243f55; font-weight: 650; }
+.academic-page .academic-content .research-emphasis { color: #146978; }
+.academic-page .academic-content .academic-highlight { color: #16735f; font-weight: 700; }
+.academic-page #publications li > em:first-child { color: #244f69; font-weight: 600; font-style: normal; }
+.academic-page #experience h3, .academic-page #projects h3 { color: #176b78; font-weight: 650; }
+.academic-page #skills strong { color: #176b78; }
+@media (min-width: 1024px) and (max-height: 740px) {
+  .academic-page .profile-sidebar { padding: 18px 22px; }
+  .academic-page .profile-heading img { width: 68px; height: 68px; margin-bottom: 12px; }
+  .academic-page .profile-heading { padding-bottom: 10px; }
+  .academic-page .profile-heading h1 { font-size: 23px; }
+  .academic-page .profile-heading > p:last-child { display: none; }
+  .academic-page .sidebar-resources { margin-top: 12px; }
+  .academic-page .profile-sidebar nav { margin-top: 14px; padding-top: 12px; }
+  .academic-page .profile-sidebar nav ul { gap: 4px; }
+  .academic-page .profile-sidebar .nav-link { min-height: 36px; padding: 6px 8px; }
+}
+
+@media (min-width: 1024px) and (max-height: 650px) {
+  .academic-page .profile-sidebar { padding-top: 14px; padding-bottom: 14px; }
+  .academic-page .profile-heading img { width: 56px; height: 56px; margin-bottom: 10px; }
+  .academic-page .sidebar-contact span { display: none; }
+  .academic-page .profile-sidebar .nav-link { font-size: 10.5px; line-height: 1.3; }
+}
