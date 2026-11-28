@@ -11,7 +11,7 @@
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Maharab Hossen – NLP and AI researcher focused on large language models, representation learning, and data-efficient model adaptation." />
+  <meta name="description" content="Maharab Hossen, Computer Science undergraduate at Nanjing Tech University. Research interests in NLP, representation learning, and data-efficient model adaptation." />
   <title>Maharab Hossen · Portfolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -36,8 +36,8 @@
       scroll-padding-top: 4.5rem;
     }
     .fade {
-      opacity: 0;
-      transform: translateY(24px);
+      opacity: 1;
+      transform: none;
       transition: opacity 0.6s ease, transform 0.6s ease;
     }
     .fade.show {
@@ -52,6 +52,7 @@
     .nav-link {
       transition: background-color 0.3s ease, color 0.3s ease;
     }
+    #mobileDrawer[aria-hidden="true"] { visibility: hidden; pointer-events: none; }
     .mobile-drawer {
       transform: translateX(100%);
       transition: transform 0.25s ease-in-out;
@@ -107,7 +108,7 @@
         <img src="images/profile.jpg" alt="Photo of Maharab Hossen" class="w-10 h-10 rounded-full object-cover ring-2 ring-primary/30" loading="lazy" width="40" height="40" />
         <div>
           <div class="text-sm font-semibold text-primary">Maharab Hossen</div>
-          <div class="text-xs text-gray-600">NLP &amp; AI Researcher</div>
+          <div class="text-xs text-gray-600">Computer Science Undergraduate</div>
         </div>
       </div>
       <button id="mobileMenuBtn" aria-controls="mobileDrawer" aria-expanded="false" aria-label="Open navigation menu" class="p-2 rounded-md hover:bg-primary/10 focus-visible:ring-2 focus-visible:ring-primary">
@@ -126,7 +127,7 @@
       <div class="py-10 px-6 text-center">
         <img src="images/profile.jpg" alt="Photo of Maharab Hossen" class="w-40 h-40 rounded-full object-cover ring-4 ring-primary/30 mx-auto" loading="lazy" width="160" height="160" />
         <h1 class="mt-4 text-3xl font-bold text-primary">Maharab Hossen</h1>
-        <p class="text-primary font-medium">NLP &amp; AI Researcher</p>
+        <p class="text-primary font-medium">Computer Science Undergraduate</p>
         <p class="text-sm text-gray-500 mt-1 italic">活到老，学到老</p>
       </div>
       <section class="px-6">
@@ -142,24 +143,23 @@
         <a href="certificates.html" target="_blank" class="mt-4 block w-full text-center px-4 py-2.5 bg-primary text-white rounded-md font-medium hover:bg-blue-800 transition-colors">
           📜 My Certificates
         </a>
-        <a href="cv.html" class="mt-3 block text-center text-accent hover:underline">View Academic CV</a>
+        <a href="cv.html" class="mt-3 block text-center text-accent hover:underline">View Web CV</a>
       </section>
       <nav class="mt-10 px-6 pb-10">
-        <ul class="grid gap-3 text-sm font-medium">
-          <li><a href="#about" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">👤 About Me</a></li>
-          <li><a href="#publications" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">📄 Publications</a></li>
-          <li><a href="#experience" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">🔬 Research Experience</a></li>
-<li><a href="#leadership" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">🤝 Leadership Experience</a></li>
-<li><a href="#education" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">🎓 Education</a></li>
-          <li><a href="#skills" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">🛠️ Skills</a></li>
-          <li><a href="#languages" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">🌐 Languages</a></li>
-          <li><a href="#certs" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">📜 Certifications</a></li>
-          <li><a href="#awards" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">🏆 Awards</a></li>
-          <li><a href="#research" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">🔬 Research</a></li>
-          <li><a href="#projects" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">💡 Projects</a></li>
-          <li><a href="#why" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">🌟 Research Approach</a></li>
-          <li><a href="#contact" class="nav-link px-4 py-2 rounded-md hover:bg-primary hover:text-white">📬 Contact</a></li>
-        </ul>
+        <ul class="space-y-2 text-sm font-medium">
+<li><a href="#about" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">About Me</a></li>
+<li><a href="#research" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Research Interests</a></li>
+<li><a href="#publications" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Publications</a></li>
+<li><a href="#experience" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Research Experience</a></li>
+<li><a href="#education" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Education</a></li>
+<li><a href="#projects" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Projects</a></li>
+<li><a href="#skills" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Skills</a></li>
+<li><a href="#awards" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Honors &amp; Awards</a></li>
+<li><a href="#leadership" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Leadership</a></li>
+<li><a href="#certs" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Certifications</a></li>
+<li><a href="#languages" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Languages</a></li>
+<li><a href="#contact" class="nav-link block px-4 py-2 rounded-md hover:bg-primary hover:text-white">Contact</a></li>
+</ul>
       </nav>
     </aside>
 
@@ -168,18 +168,55 @@
 
       <section id="about" class="fade space-y-4" tabindex="0">
 <h2 class="text-2xl font-semibold text-primary border-b pb-1">About Me</h2>
-<p>Hello! I’m <strong>Maharab Hossen</strong>, a Computer Science &amp; Technology undergraduate at <strong>Nanjing Tech University</strong>, with a CGPA of <strong>3.55/4.00</strong> and expected graduation in <strong>June 2027</strong>. I am based in Nanjing, Pukou, Jiangsu, China.</p><p>My research focuses on natural language processing, intelligent representation learning, and data-efficient model adaptation. My experience includes LLM inference, distributed AI systems, reinforcement learning for traffic control, and embedded autonomous driving.</p>
+<p>I’m <strong>Maharab Hossen</strong>, a B.Sc. student in Computer Science &amp; Technology at <strong>Nanjing Tech University</strong>, expecting to graduate in <strong>June 2027</strong> with a current CGPA of <strong>3.55/4.00</strong>.</p>
+<p>My research experience spans efficient LLM inference, reinforcement learning for traffic control, distributed AI computing, and embedded autonomous driving. Two manuscripts have been accepted: one in <em>Transportation Safety and Environment</em> and one at <em>ICEFront 2026</em>.</p>
+<div class="flex flex-wrap gap-3"><a href="Maharab_CV.pdf" target="_blank" rel="noopener" class="inline-block rounded-md bg-primary px-4 py-2 text-white font-medium hover:bg-blue-800">Download CV (PDF)</a><a href="https://github.com/maharab549" target="_blank" rel="noopener" class="inline-block rounded-md border border-primary px-4 py-2 text-primary font-medium hover:bg-blue-50">Research Code</a></div>
 </section>
-  <section id="research" class="fade space-y-4" tabindex="0">
+
+      <section id="research" class="fade space-y-4" tabindex="0">
 <h2 class="text-2xl font-semibold text-primary border-b pb-1">Research Interests</h2>
-<p>My research focuses on natural language processing and intelligent representation learning, with particular interests in large language models, semantic representation, and data‑efficient model adaptation. I aim to explore how deep‑learning and Transformer‑based techniques can improve language understanding, representation quality, and generalisation under limited or heterogeneous training data. My research interests include natural language processing, large language models, representation learning, semi‑supervised learning, text classification, Transformer models, model adaptation, and intelligent information processing.</p>
+<p>My research focuses on <strong>natural language processing and representation learning</strong>, particularly how Transformer-based models can improve language understanding and generalise with limited or heterogeneous training data.</p><ul class="list-disc pl-5 space-y-2"><li><strong>Large language models and semantic representations:</strong> improving representation quality for language understanding and text classification.</li><li><strong>Data-efficient learning:</strong> semi-supervised learning and model adaptation when labelled data are limited.</li></ul>
 </section>
+
       <section id="publications" class="fade space-y-4" tabindex="0">
 <h2 class="text-2xl font-semibold text-primary border-b pb-1">Publications</h2>
 <ul class="list-disc pl-5 space-y-2">
 <li><em>M‑RESLIGHT: Deep Residual Reinforcement Learning Framework for Urban Traffic Control</em>. Accepted in <em>Transportation Safety and Environment</em> (Oxford University Press), 1 September 2026.</li>
 <li><em>CausalFabricNet: Unified Open‑Set Anomaly Detection and Causal Root‑Cause Diagnosis in Fabric Inspection</em>. Accepted at ICEFront 2026 (Paper ID: 635); forthcoming in ACM International Conference Proceedings Series (ACM ICPS).</li>
 </ul>
+</section>
+
+      <section id="experience" class="fade space-y-4" tabindex="0">
+<h2 class="text-2xl font-semibold text-primary border-b pb-1">Research Experience</h2>
+<article class="border-l-2 border-blue-200 pl-4 space-y-2"><h3 class="font-semibold text-primary">Cooperative Research Lab — Researcher / System Engineer</h3><p class="text-sm text-gray-500">2025 – Present</p>
+<p><em>M‑RESLIGHT — Deep Residual Reinforcement Learning Framework for Urban Traffic Control | Manuscript accepted with Oxford University Press</em></p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Designed an AI system architecture for large‑scale traffic signal control using Deep Reinforcement Learning.</li>
+<li>Developed scalable traffic‑state representations and an integrated training–simulation pipeline.</li>
+<li>Investigated system scalability, efficient inference, and intelligent decision‑making across large traffic networks.</li>
+</ul>
+</article>
+<article class="border-l-2 border-blue-200 pl-4 space-y-2"><h3 class="font-semibold text-primary">Nanjing Tech University — Artificial Intelligence Research Group, Research Assistant</h3><p class="text-sm text-gray-500">Oct 2024 – Apr 2025</p>
+<p><em>LLM Systems &amp; Efficient LLM Inference</em></p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Researched LLM systems and efficient inference, focusing on system efficiency and scalable model execution.</li>
+<li>Worked with GPU computing, CUDA, PyTorch, vLLM, ONNX Runtime, and TensorRT for AI model deployment.</li>
+<li>Investigated LLM optimisation, model quantisation, and runtime efficiency for intelligent computing workloads.</li>
+</ul>
+</article>
+<article class="border-l-2 border-blue-200 pl-4 space-y-2"><h3 class="font-semibold text-primary">AI Systems &amp; Distributed Computing Lab — Systems Research Project</h3><p class="text-sm text-gray-500">2024 – 2025</p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Explored distributed computing and system architectures for scalable AI workloads.</li>
+<li>Investigated resource allocation, parallel computing, GPU computing, and heterogeneous systems.</li>
+<li>Developed system‑level components for LLM inference and AI acceleration, focusing on runtime and memory optimisation.</li>
+</ul>
+</article>
+<article class="border-l-2 border-blue-200 pl-4 space-y-2"><h3 class="font-semibold text-primary">IRCM Lab — Autonomous Driving Researcher</h3><p class="text-sm text-gray-500">2024 – 2025</p>
+<ul class="list-disc pl-5 space-y-2">
+<li>Worked on AI system architecture and intelligent computing for autonomous driving applications.</li>
+<li>Integrated AI perception and decision‑making components into an embedded computing pipeline.</li>
+<li>Explored edge AI and AI model deployment under real‑time system constraints.</li>
+</ul></article>
 </section>
 
       <section id="education" class="fade space-y-4" tabindex="0">
@@ -192,45 +229,6 @@
 <p>Science | GPA: 5.0/5.0</p>
 <p>Bangladesh</p>
 </section>
-
-      <section id="skills" class="fade space-y-4" tabindex="0">
-<h2 class="text-2xl font-semibold text-primary border-b pb-1">Skills</h2>
-<p><strong>Programming</strong>: Python, C++, JavaScript, Bash, SQL, Git</p>
-<p><strong>Deep Learning &amp; AI Frameworks</strong>: PyTorch, TensorFlow, Hugging Face Transformers, ONNX Runtime, TensorRT</p>
-<p><strong>LLM Systems</strong>: Fine‑Tuning (LoRA, QLoRA), RAG Pipelines, KV Cache Optimisation, Model Quantisation (GPTQ, AWQ), vLLM, Tensor Parallelism, ONNX Optimisation</p>
-<p><strong>Machine Learning</strong>: Reinforcement Learning, Transfer Learning</p>
-<p><strong>Systems &amp; Deployment</strong>: Linux, Docker, Kubernetes, CUDA, NVIDIA Jetson, FastAPI, Redis, PostgreSQL, High‑Performance Computing, Distributed Training</p>
-</section>
-
-      <section id="languages" class="fade space-y-4" tabindex="0">
-<h2 class="text-2xl font-semibold text-primary border-b pb-1">Languages</h2>
-<p>Bengali: Native | English: Professional Proficiency | Chinese (Mandarin): Conversational (HSK‑4)</p>
-</section>
-
-      <section id="certs" class="fade space-y-4" tabindex="0">
-<h2 class="text-2xl font-semibold text-primary border-b pb-1">Certifications</h2>
-<ul class="list-disc pl-5 space-y-2">
-<li>Deep Learning Specialization — Coursera</li>
-<li>Advanced Intelligent Computing &amp; Deep Learning — Coursera</li>
-<li>Distributed Systems &amp; Cloud Architecture — Linux Academy</li>
-<li>Jetson Nano Developer Workshop — NVIDIA</li>
-<li>Advanced Computer Vision with OpenCV — Professional</li>
-</ul>
-</section>
-
-      <section id="awards" class="fade space-y-4" tabindex="0">
-<h2 class="text-2xl font-semibold text-primary border-b pb-1">Honors & Awards</h2>
-<ul class="list-disc pl-5 space-y-2">
-<li>27th China Robot and Artificial Intelligence Competition — National Finals, Third Prize</li>
-<li>27th China Robot and Artificial Intelligence Competition — Provincial Final, Second Prize</li>
-<li>Nanjing Government Scholarship (Top 1% Academic Excellence) — Nanjing Tech University</li>
-<li>Red Cross First Aider Certificate (ID NO: 320101242003731000482)</li>
-<li>Nanjing Tech University 9th Red Cross First Aid Contest — Group First Prize</li>
-<li>Nanjing Tech University 9th Red Cross First Aid Contest — Outstanding First Responder</li>
-</ul>
-</section>
-
-    
 
       <section id="projects" class="fade space-y-4" tabindex="0">
 <h2 class="text-2xl font-semibold text-primary border-b pb-1">Projects</h2>
@@ -245,41 +243,28 @@
 <article class="repo-card"><h3 class="font-semibold text-primary">Weave</h3><p class="text-sm text-gray-700 mt-1">Hugging Face dataset merging toolkit.</p></article>
 </section>
 
-      <section id="why" class="fade space-y-4" tabindex="0">
-<h2 class="text-2xl font-semibold text-primary border-b pb-1">Research Approach</h2>
-<p>My research aims to improve language understanding, representation quality, and generalisation under limited or heterogeneous training data. I combine deep learning and Transformer-based methods with practical experience in model adaptation, efficient inference, and scalable AI systems.</p>
+      <section id="skills" class="fade space-y-4" tabindex="0">
+<h2 class="text-2xl font-semibold text-primary border-b pb-1">Skills</h2>
+<p><strong>Programming</strong>: Python, C++, JavaScript, Bash, SQL, Git</p>
+<p><strong>Deep Learning &amp; AI Frameworks</strong>: PyTorch, TensorFlow, Hugging Face Transformers, ONNX Runtime, TensorRT</p>
+<p><strong>LLM Systems</strong>: Fine‑Tuning (LoRA, QLoRA), RAG Pipelines, KV Cache Optimisation, Model Quantisation (GPTQ, AWQ), vLLM, Tensor Parallelism, ONNX Optimisation</p>
+<p><strong>Machine Learning</strong>: Reinforcement Learning, Transfer Learning</p>
+<p><strong>Systems &amp; Deployment</strong>: Linux, Docker, Kubernetes, CUDA, NVIDIA Jetson, FastAPI, Redis, PostgreSQL, High‑Performance Computing, Distributed Training</p>
 </section>
 
-<section id="experience" class="fade space-y-4" tabindex="0">
-<h2 class="text-2xl font-semibold text-primary border-b pb-1">Research Experience</h2>
-<p><strong>Cooperative Research Lab — Researcher / System Engineer</strong> 2025 – Present</p>
-<p><em>M‑RESLIGHT — Deep Residual Reinforcement Learning Framework for Urban Traffic Control | Manuscript accepted with Oxford University Press</em></p>
+      <section id="awards" class="fade space-y-4" tabindex="0">
+<h2 class="text-2xl font-semibold text-primary border-b pb-1">Honors & Awards</h2>
 <ul class="list-disc pl-5 space-y-2">
-<li>Designed an AI system architecture for large‑scale traffic signal control using Deep Reinforcement Learning.</li>
-<li>Developed scalable traffic‑state representations and an integrated training–simulation pipeline.</li>
-<li>Investigated system scalability, efficient inference, and intelligent decision‑making across large traffic networks.</li>
-</ul>
-<p><strong>Nanjing Tech University — Artificial Intelligence Research Group, Research Assistant</strong> Oct 2024 – Apr 2025</p>
-<p><em>LLM Systems &amp; Efficient LLM Inference</em></p>
-<ul class="list-disc pl-5 space-y-2">
-<li>Researched LLM systems and efficient inference, focusing on system efficiency and scalable model execution.</li>
-<li>Worked with GPU computing, CUDA, PyTorch, vLLM, ONNX Runtime, and TensorRT for AI model deployment.</li>
-<li>Investigated LLM optimisation, model quantisation, and runtime efficiency for intelligent computing workloads.</li>
-</ul>
-<p><strong>AI Systems &amp; Distributed Computing Lab — Systems Research Project</strong> 2024 – 2025</p>
-<ul class="list-disc pl-5 space-y-2">
-<li>Explored distributed computing and system architectures for scalable AI workloads.</li>
-<li>Investigated resource allocation, parallel computing, GPU computing, and heterogeneous systems.</li>
-<li>Developed system‑level components for LLM inference and AI acceleration, focusing on runtime and memory optimisation.</li>
-</ul>
-<p><strong>IRCM Lab — Autonomous Driving Researcher</strong> 2024 – 2025</p>
-<ul class="list-disc pl-5 space-y-2">
-<li>Worked on AI system architecture and intelligent computing for autonomous driving applications.</li>
-<li>Integrated AI perception and decision‑making components into an embedded computing pipeline.</li>
-<li>Explored edge AI and AI model deployment under real‑time system constraints.</li>
+<li>27th China Robot and Artificial Intelligence Competition — National Finals, Third Prize</li>
+<li>27th China Robot and Artificial Intelligence Competition — Provincial Final, Second Prize</li>
+<li>Nanjing Government Scholarship (Top 1% Academic Excellence) — Nanjing Tech University</li>
+<li>Red Cross First Aider Certificate (ID NO: 320101242003731000482)</li>
+<li>Nanjing Tech University 9th Red Cross First Aid Contest — Group First Prize</li>
+<li>Nanjing Tech University 9th Red Cross First Aid Contest — Outstanding First Responder</li>
 </ul>
 </section>
-<section id="leadership" class="fade space-y-4" tabindex="0">
+
+      <section id="leadership" class="fade space-y-4" tabindex="0">
 <h2 class="text-2xl font-semibold text-primary border-b pb-1">Leadership Experience</h2>
 <p><strong>Vice President, Publicity Department, Overseas College — Nanjing Tech University</strong> 2024 – Present</p>
 <ul class="list-disc pl-5 space-y-2">
@@ -289,6 +274,23 @@
 <li>Planned and executed overall event logistics and arrangements for department‑run functions.</li>
 </ul>
 </section>
+
+      <section id="certs" class="fade space-y-4" tabindex="0">
+<h2 class="text-2xl font-semibold text-primary border-b pb-1">Certifications</h2>
+<ul class="list-disc pl-5 space-y-2">
+<li>Deep Learning Specialization — Coursera</li>
+<li>Advanced Intelligent Computing &amp; Deep Learning — Coursera</li>
+<li>Distributed Systems &amp; Cloud Architecture — Linux Academy</li>
+<li>Jetson Nano Developer Workshop — NVIDIA</li>
+<li>Advanced Computer Vision with OpenCV — Professional</li>
+</ul>
+</section>
+
+      <section id="languages" class="fade space-y-4" tabindex="0">
+<h2 class="text-2xl font-semibold text-primary border-b pb-1">Languages</h2>
+<p>Bengali: Native | English: Professional Proficiency | Chinese (Mandarin): Conversational (HSK‑4)</p>
+</section>
+
       <section id="contact" class="fade space-y-4" tabindex="0">
         <h2 class="text-2xl font-semibold text-primary border-b pb-1">Contact</h2>
         <p>Nanjing, Pukou, Jiangsu, China · <a href="tel:+8619850058702" class="text-accent hover:underline">+86 19850058702</a></p>
@@ -351,7 +353,7 @@
           <img src="images/profile.jpg" alt="Photo of Maharab Hossen" class="w-12 h-12 rounded-full object-cover ring-2 ring-primary/30" loading="lazy" width="48" height="48" />
           <div>
             <div class="text-sm font-semibold text-primary">Maharab Hossen</div>
-            <div class="text-xs text-gray-600">NLP &amp; AI Researcher</div>
+            <div class="text-xs text-gray-600">Computer Science Undergraduate</div>
             <div class="text-xs text-gray-400 italic">活到老，学到老</div>
           </div>
         </div>
@@ -363,21 +365,20 @@
       </div>
 
       <nav>
-        <ul class="space-y-3 text-sm font-medium text-gray-800">
-          <li><a href="#about" class="mobile-link block px-3 py-2 rounded-md nav-link">👤 About Me</a></li>
-          <li><a href="#publications" class="mobile-link block px-3 py-2 rounded-md nav-link">📄 Publications</a></li>
-          <li><a href="#experience" class="mobile-link block px-3 py-2 rounded-md nav-link">🔬 Research Experience</a></li>
-<li><a href="#leadership" class="mobile-link block px-3 py-2 rounded-md nav-link">🤝 Leadership Experience</a></li>
-<li><a href="#education" class="mobile-link block px-3 py-2 rounded-md nav-link">🎓 Education</a></li>
-          <li><a href="#skills" class="mobile-link block px-3 py-2 rounded-md nav-link">🛠️ Skills</a></li>
-          <li><a href="#languages" class="mobile-link block px-3 py-2 rounded-md nav-link">🌐 Languages</a></li>
-          <li><a href="#certs" class="mobile-link block px-3 py-2 rounded-md nav-link">📜 Certifications</a></li>
-          <li><a href="#awards" class="mobile-link block px-3 py-2 rounded-md nav-link">🏆 Awards</a></li>
-          <li><a href="#research" class="mobile-link block px-3 py-2 rounded-md nav-link">🔬 Research</a></li>
-          <li><a href="#projects" class="mobile-link block px-3 py-2 rounded-md nav-link">💡 Projects</a></li>
-          <li><a href="#why" class="mobile-link block px-3 py-2 rounded-md nav-link">🌟 Research Approach</a></li>
-          <li><a href="#contact" class="mobile-link block px-3 py-2 rounded-md nav-link">📬 Contact</a></li>
-        </ul>
+        <ul class="space-y-2 text-sm font-medium">
+<li><a href="#about" class="mobile-link block px-3 py-2 rounded-md nav-link">About Me</a></li>
+<li><a href="#research" class="mobile-link block px-3 py-2 rounded-md nav-link">Research Interests</a></li>
+<li><a href="#publications" class="mobile-link block px-3 py-2 rounded-md nav-link">Publications</a></li>
+<li><a href="#experience" class="mobile-link block px-3 py-2 rounded-md nav-link">Research Experience</a></li>
+<li><a href="#education" class="mobile-link block px-3 py-2 rounded-md nav-link">Education</a></li>
+<li><a href="#projects" class="mobile-link block px-3 py-2 rounded-md nav-link">Projects</a></li>
+<li><a href="#skills" class="mobile-link block px-3 py-2 rounded-md nav-link">Skills</a></li>
+<li><a href="#awards" class="mobile-link block px-3 py-2 rounded-md nav-link">Honors &amp; Awards</a></li>
+<li><a href="#leadership" class="mobile-link block px-3 py-2 rounded-md nav-link">Leadership</a></li>
+<li><a href="#certs" class="mobile-link block px-3 py-2 rounded-md nav-link">Certifications</a></li>
+<li><a href="#languages" class="mobile-link block px-3 py-2 rounded-md nav-link">Languages</a></li>
+<li><a href="#contact" class="mobile-link block px-3 py-2 rounded-md nav-link">Contact</a></li>
+</ul>
 
         <div class="mt-6 text-sm text-gray-600 space-y-2">
           <p><strong>Email:</strong> <a href="mailto:maharab131@gmail.com" class="text-accent hover:underline">maharab131@gmail.com</a></p>
@@ -432,6 +433,7 @@
       });
     });
 
+    const closeDrawerBtn = document.getElementById('closeDrawerBtn');
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileDrawer = document.getElementById('mobileDrawer');
     const mobileLinks = document.querySelectorAll('.mobile-link');
@@ -465,6 +467,10 @@
         }
         closeDrawer();
       });
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') closeDrawer();
     });
 
     window.addEventListener('resize', () => {
